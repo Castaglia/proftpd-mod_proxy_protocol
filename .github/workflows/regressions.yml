@@ -27,10 +27,8 @@ jobs:
 
     strategy:
       matrix:
-        compiler:
-          - gcc
         container:
-          - ubuntu:22.04
+          - ubuntu:26.04
 
     container: ${{ matrix.container }}
 
