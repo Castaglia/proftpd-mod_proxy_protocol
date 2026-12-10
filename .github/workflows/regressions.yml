@@ -48,8 +48,8 @@ jobs:
       - name: Install Ubuntu packages
         run: |
           apt-get update -qq
-          # for builds
-          apt-get install -y --no-install-recommends clang gcc git make tzdata build-essential
+          # for builds; for this, we DO install the recommended packages
+          apt-get install -y clang gcc git make tzdata build-essential
 
           # for OpenSSL support
           apt-get install -y --no-install-recommends libssl-dev
